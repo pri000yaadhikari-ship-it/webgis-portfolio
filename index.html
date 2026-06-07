@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bishal Kumar Jha | Geomatics Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <header>
+       <img src="20251125_110809.jpg" alt="Bishal Kumar Jha" class="profile-pic">
+        <h1>Bishal Kumar Jha</h1>
+        <h2>Geomatics Engineering Student | GIS & WebGIS Analyst</h2>
+        <p>
+            📧 <a href="mailto:bishalrazz247@gmail.com">mailto:bishalrazz247@gmail.com</a> |
+            💼 <a href="https://www.linkedin.com/feed/" target="_blank">LinkedIn</a> |
+            💻 <a href="https://github.com/bishaljhagis" target="_blank">GitHub</a>
+        </p>
+    </header>
+
+    <div class="container">
+
+        <div>
+            <section class="card" id="skills">
+                <h2>Technical Skills</h2>
+                <div class="skills-category">
+                    <h3>GIS & Remote Sensing</h3>
+                    <ul>
+                        <li>ArcGIS Pro</li>
+                        <li>QGIS</li>
+                        <li>Satellite Image Processing</li>
+                        <li>Spatial Analysis</li>
+                        <li>GNSS Data Handling</li>
+                        <li>Cartography & Map Design</li>
+                        <li>Georeferencing & Digitization</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3>Web GIS</h3>
+                    <ul>
+                        <li>Leaflet.js</li>
+                        <li>OpenLayers</li>
+                        <li>GeoServer</li>
+                        <li>Web Map Services (WMS)</li>
+                        <li>Web Feature Services (WFS)</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>PyQGIS</li>
+                        <li>JavaScript</li>
+                        <li>HTML5 & CSS3</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3>Spatial Databases</h3>
+                    <ul>
+                        <li>PostgreSQL</li>
+                        <li>PostGIS</li>
+                        <li>Database Design</li>
+                        <li>Spatial Querying</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Areas of Interest</h2>
+                <ul class="achievement-list">
+                    <li>WebGIS Development</li>
+                    <li>Remote Sensing Analytics</li>
+                    <li>Spatial Databases</li>
+                    <li>Disaster Mitigation Mapping</li>
+                    <li>Open Source Applications</li>
+                </ul>
+            </section>
+        </div>
+
+        <div>
+            <section class="card">
+                <h2>About Me</h2>
+                <p class="about-text">
+                    I am a Geomatics Engineering student passionate about utilizing Geographic Information Systems (GIS), Remote Sensing data streams, and automated programming tools to address spatial questions. I specialize in designing structured backend spatial databases and writing custom scripts to handle large-scale vector geometries efficiently.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Academic History</h2>
+                <div class="timeline-item">
+                    <h3>Bachelor in Geomatics Engineering</h3>
+                    <span>Kathmandu University | 2022 – Present</span>
+                    <p>Focusing on Spatial Data Infrastructures, Geodesy, Advanced Remote Sensing, and WebGIS architectures.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Higher Secondary Education (+2 Science)</h3>
+                    <span>NIST, Lalitpur | 2020 – 2022</span>
+                    <p>Completed Science track with primary emphasis on Mathematics and Physics foundations.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Secondary Education Examination (SEE)</h3>
+                    <span>Sainik Awasiya Mahavidyalaya | 2020</span>
+                    <p>Graduated secondary education program with strong academic credentials.</p>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Project History</h2>
+                <div class="timeline-item">
+                    <h3>Districtwise Subject Enrollment Explorer</h3>
+                    <span>WebGIS Assignment Project</span>
+                    <p>Designed and programmed a responsive web choropleth visualization map parsing academic distribution variables via dynamic data filtering.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Land Use Land Cover (LULC) Classification</h3>
+                    <span>Remote Sensing Project</span>
+                    <p>Executed satellite imagery feature extractions and generated thematic maps evaluating shifting surface covers.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Spatial Vector Matrix Layouts</h3>
+                    <span>ArcGIS Pro Project</span>
+                    <p>Constructed complete topology guidelines, database structures, and map templates inside ArcGIS Pro environments.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Rapid Spatial Prototype Interface</h3>
+                    <span>Hackathon Development Track</span>
+                    <p>Worked within a collaborative development team to configure geospatial vector layers under competitive project timelines.</p>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>My Location Map</h2>
+                <div id="map"></div>
+            </section>
+
+            <section class="card">
+                <h2>Certifications & Training</h2>
+                <div class="timeline-item">
+                    <h3>Remote Sensing Application Workshops</h3>
+                    <p>Trained in satellite data handling, index generation, and image interpretation routines.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>OpenStreetMap (OSM) Contributor Mapping</h3>
+                    <p>Completed remote mapathons focused on generating high-fidelity vector traces for open spatial inventories.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Python for Geospatial Applications</h3>
+                    <p>Developed custom workflow logic scripts utilizing standalone geographic parsing libraries.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Bishal Kumar Jha | Geomatics Engineering Portfolio</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script>
+        // Initialize Map
+        var map = L.map('map').setView([28.2000, 84.1240], 7); 
+
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Class breaks matching Grade 1 enrollment data values
+        function getColor(d) {
+            return d > 40000 ? '#084594' :
+                   d > 25000 ? '#2171b5' :
+                   d > 15000 ? '#4292c6' :
+                   d > 10000 ? '#6baed6' :
+                   d > 5000  ? '#9ecae1' :
+                               '#eff3ff';
+        }
+
+        function style(feature) {
+            return {
+                fillColor: getColor(feature.properties.Grade_1 || 0),
+                color: "white",
+                weight: 1.2,
+                opacity: 1,
+                fillOpacity: 0.8
+            };
+        }
+
+        var geojson;
+
+        function highlightFeature(e) {
+            var layer = e.target;
+            layer.setStyle({
+                weight: 3,
+                color: '#222',
+                fillOpacity: 0.9
+            });
+            layer.bringToFront();
+            info.update(layer.feature.properties);
+        }
+
+        function resetHighlight(e) {
+            geojson.resetStyle(e.target);
+            info.update(); 
+        }
+
+        function zoomToFeature(e) {
+            map.fitBounds(e.target.getBounds());
+        }
+
+        function onEachFeature(feature, layer) {
+            layer.on({
+                mouseover: highlightFeature,
+                mouseout: resetHighlight,
+                click: zoomToFeature
+            });
+        }
+
+        // Info Panel Control
+        var info = L.control({position: 'topright'});
+
+        info.onAdd = function (map) {
+            this._div = L.DomUtil.create('div', 'info'); 
+            this.update();
+            return this._div;
+        };
+
+        info.update = function (props) {
+            if (!props) {
+                this._div.innerHTML = '<h4>Student Enrollment</h4>Hover over a district';
+                return;
+            }
+
+            let dName = props.DISTRICT_1 || props.DISTRICTS || "Unknown";
+            let g1 = props.Grade_1 || 0;
+            let g2 = props.Grade_2 || 0;
+            let g3 = props.Grade_3 || 0;
+
+            this._div.innerHTML = `
+                <h4>${dName} District</h4>
+                <p style="margin: 4px 0;"><b>Grade 1 Enrollment:</b> ${g1.toLocaleString()}</p>
+                <p style="margin: 4px 0;"><b>Grade 2 Enrollment:</b> ${g2.toLocaleString()}</p>
+                <p style="margin: 4px 0;"><b>Grade 3 Enrollment:</b> ${g3.toLocaleString()}</p>
+            `;
+        };
+
+        info.addTo(map);
+
+        // Legend Control
+        var legend = L.control({position: 'bottomright'});
+
+        legend.onAdd = function (map) {
+            var div = L.DomUtil.create('div', 'info legend'),
+                grades = [0, 5000, 10000, 15000, 25000, 40000];
+
+            div.innerHTML = '<strong>Grade 1 Pupils</strong><br>';
+            for (var i = 0; i < grades.length; i++) {
+                div.innerHTML +=
+                    '<i style="background:' + getColor(grades[i] + 1) + '"></i> ' +
+                    grades[i].toLocaleString() + (grades[i + 1] ? '&ndash;' + grades[i + 1].toLocaleString() + '<br>' : '+');
+            }
+            return div;
+        };
+
+        legend.addTo(map);
+
+        // 🚀 FIXED FETCH PATH HERE:
+        fetch('Nepal_districtwiseenrollmentmap.geojson')
+            .then(res => {
+                if (!res.ok) throw new Error('File not found');
+                return res.json();
+            })
+            .then(data => {
+                geojson = L.geoJSON(data, {
+                    style: style,
+                    onEachFeature: onEachFeature
+                }).addTo(map);
+            })
+            .catch(err => console.error('Map loading error:', err));
+    </script>
+</body>
+</html>
